@@ -14,6 +14,7 @@ jobs:
     name: Build linux/arm64
     uses: abhi1693/actions/.github/workflows/docker-build-push.yml@v1
     with:
+      enable-cache: true
       push: true
       matrix: '[{"runner":"ubuntu-24.04-arm","platform":"linux/arm64"}]'
       image: ghcr.io/${{ github.repository }}
